@@ -1,0 +1,17 @@
+# Environment files
+backend/.env
+frontend/.env
+.env
+
+# Node
+node_modules/
+
+# Next.js
+.next/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
