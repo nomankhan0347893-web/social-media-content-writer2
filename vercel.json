@@ -2,12 +2,12 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "backend": {
-      "root": "backend",
-      "framework": "express"
+      "root": "ai-social-content-agent/backend",
+      "framework": "fastapi"
     },
     "frontend": {
-      "root": "frontend",
-      "framework": "nextjs"
+      "root": "ai-social-content-agent/frontend",
+      "framework": "vite"
     }
   },
   "rewrites": [
