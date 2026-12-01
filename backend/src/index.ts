@@ -80,8 +80,12 @@ async function seedSystemTemplates() {
   }
 }
 
-// Start Server
-app.listen(PORT, async () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-  await seedSystemTemplates();
-});
+// Start Server (local development; Vercel handles invocation via default export)
+if (!process.env.VERCEL) {
+  app.listen(PORT, async () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+    await seedSystemTemplates();
+  });
+}
+
+export default app;
